@@ -19,7 +19,8 @@ import org.springframework.web.bind.annotation.RequestParam;
 
 @RestController
 @RequestMapping("/api/board")
-@CrossOrigin(origins = "http://127.0.0.1:5500", allowedHeaders = "*")
+//@CrossOrigin(origins = "http://127.0.0.1:5500", allowedHeaders = "*")
+@CrossOrigin(origins = "http://10.1.2.6", allowedHeaders = "*")
 public class BoardRestController {
 
 
